@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "P2P Chat",
+    "slug": "p2p-chat",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#1F1F1F",
+      "resizeMode": "contain"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.p2pchat.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#1F1F1F"
+      },
+      "package": "com.p2pchat.app"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "d94797dd-b283-4b46-b9db-9413a2da37ea"
+      }
+    }
+  }
+}

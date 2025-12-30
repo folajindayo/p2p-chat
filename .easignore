@@ -1,0 +1,14 @@
+# Exclude Cargo/Rust files
+.cargo/
+**/.cargo/
+
+# Exclude system cache files
+Library/
+*.cache
+
+# Exclude Android emulator files
+.android/
+
+# Exclude system files
+.CFUserTextEncoding
+
